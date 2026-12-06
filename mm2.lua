@@ -1,3 +1,4 @@
+-- MM2 Ultimate | (c) 2026 YusufbekDesign | MIT License
 --[[ MM2 ULTIMATE v2 | Aura • Fly • ESP • Farm ]]
 local Players, Workspace = game:GetService("Players"), game:GetService("Workspace")
 local RunService, UIS, VU = game:GetService("RunService"), game:GetService("UserInputService"), game:GetService("VirtualUser")
